@@ -1,7 +1,7 @@
 # 設計書：ラック型（ロボット）
 
 爆速育成RPGの初期キャラ3。素体デザイン決定稿は
-docs/raising-rpg-trio-v8.png（右のグレー）。
+docs/raising-rpg/char_luck.png。
 
 ## 基本
 

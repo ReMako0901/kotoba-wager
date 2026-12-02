@@ -1,7 +1,7 @@
 # 設計書：HP型（女）
 
 爆速育成RPGの初期キャラ2。素体デザイン決定稿は
-docs/raising-rpg-trio-v8.png（中央のピンク）。
+docs/raising-rpg/char_hp.png。
 
 ## 基本
 

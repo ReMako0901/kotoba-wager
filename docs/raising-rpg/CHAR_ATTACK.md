@@ -1,7 +1,7 @@
 # 設計書：攻撃力型（男）
 
 爆速育成RPGの初期キャラ1。素体デザイン決定稿は
-docs/raising-rpg-trio-v8.png（左の水色）。
+docs/raising-rpg/char_attack.png。
 
 ## 基本
 
