@@ -31,6 +31,12 @@
 - HP型（女）: 基礎HPが高く伸びやすい。
 - ラック型（中性・ロボット）: ギャンブル勝率が少し高い。
 
+## キャラ設計書
+
+- 攻撃力型（男）: docs/raising-rpg/CHAR_ATTACK.md
+- HP型（女）: docs/raising-rpg/CHAR_HP.md
+- ラック型（ロボット）: docs/raising-rpg/CHAR_LUCK.md
+
 ## キャラの見た目
 
 - 本格的な人形キャラではなく、マスコット的な感じ。
