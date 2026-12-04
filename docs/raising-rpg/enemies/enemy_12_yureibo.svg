@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<!-- ゆうれいぼう : 色は style 内の c-body / c-accent / c-sub / line の値を変えると替えられる -->
+<style>:root{--c-body:#F4F6F8;--c-accent:#B8E0F0;--c-sub:#D9D2F0;--line:#2D0C00;}</style>
+<path d="M62 182 L62 62 Q62 34 90 34 L150 34 Q178 34 178 62 L178 182 L160 166 L141 182 L120 166 L99 182 L80 166 Z" fill="var(--line)" stroke="var(--line)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="52" cy="120" r="15" fill="var(--line)" stroke="var(--line)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="188" cy="120" r="15" fill="var(--line)" stroke="var(--line)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M62 182 L62 62 Q62 34 90 34 L150 34 Q178 34 178 62 L178 182 L160 166 L141 182 L120 166 L99 182 L80 166 Z" fill="var(--c-body)" /><circle cx="52" cy="120" r="15" fill="var(--c-body)" /><circle cx="188" cy="120" r="15" fill="var(--c-body)" />
+<ellipse cx="96" cy="104" rx="7" ry="11" fill="var(--line)"/><ellipse cx="144" cy="104" rx="7" ry="11" fill="var(--line)"/><path d="M102 134 Q111 127 120 134 Q129 141 138 134" fill="none" stroke="var(--line)" stroke-width="6" stroke-linecap="round"/>
+</svg>
